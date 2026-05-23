@@ -4,7 +4,7 @@ import about2 from "@/public/about-2.jpg";
 
 
 export const metadata = {
-      title: "Guest area",
+      title: "About",
       description: "Info about various hotels",
   };
 export default function Page() {

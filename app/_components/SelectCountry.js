@@ -1,9 +1,9 @@
-// import { getCountries } from '@/app/_lib/data-service';
+ import { getCountries } from '@/app/_lib/data-service';
 
 // Let's imagine your colleague already built this component 😃
 
 async function SelectCountry({ defaultCountry, name, id, className }) {
-  const countries = [];
+  const countries = await getCountries();
   const flag =
     countries.find((country) => country.name === defaultCountry)?.flag ?? '';
 
